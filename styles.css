@@ -1,0 +1,112 @@
+.alt-text-checker-modal .alt-text-checker-summary {
+	margin-bottom: var(--size-4-3);
+}
+
+.alt-text-checker-group h3 {
+	margin-top: var(--size-4-4);
+}
+
+.alt-text-checker-row {
+	display: flex;
+	gap: var(--size-4-3);
+	padding: var(--size-4-3) 0;
+	border-top: 1px solid var(--background-modifier-border);
+}
+
+.alt-text-checker-preview {
+	flex: 0 0 72px;
+	height: 72px;
+	border-radius: var(--radius-s);
+	overflow: hidden;
+	background-color: var(--background-secondary);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.alt-text-checker-preview img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: contain;
+}
+
+.alt-text-checker-preview-empty {
+	color: var(--text-faint);
+	font-size: var(--font-ui-smaller);
+	text-align: center;
+	padding: var(--size-4-1);
+}
+
+.alt-text-checker-body {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.alt-text-checker-row-head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-2);
+	align-items: baseline;
+}
+
+.alt-text-checker-name {
+	font-weight: var(--font-semibold);
+	word-break: break-all;
+}
+
+.alt-text-checker-current,
+.alt-text-checker-counter,
+.alt-text-checker-note {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.alt-text-checker-places {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-3);
+	font-size: var(--font-ui-small);
+	margin-top: var(--size-4-1);
+}
+
+.alt-text-checker-editor {
+	display: flex;
+	gap: var(--size-4-2);
+	align-items: center;
+	margin-top: var(--size-4-2);
+}
+
+.alt-text-checker-input {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.alt-text-checker-counter.alt-text-checker-over {
+	color: var(--text-error);
+}
+
+.alt-text-checker-actions {
+	display: flex;
+	gap: var(--size-4-2);
+	margin-top: var(--size-4-2);
+}
+
+.alt-text-checker-note {
+	margin-top: var(--size-4-1);
+}
+
+.alt-text-checker-note:empty {
+	display: none;
+}
+
+.alt-text-checker-done .alt-text-checker-preview {
+	opacity: 0.5;
+}
+
+.alt-text-checker-more {
+	margin-top: var(--size-4-3);
+}
+
+.alt-text-checker-status-bar {
+	cursor: pointer;
+}

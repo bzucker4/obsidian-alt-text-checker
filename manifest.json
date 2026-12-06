@@ -1,0 +1,11 @@
+{
+	"id": "alt-text-checker",
+	"name": "Alt Text Checker",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.7",
+	"description": "Find images in your notes with missing, file name or generic alt text, write a description once, and save it into every place the image is used.",
+	"author": "Brian Zucker",
+	"authorUrl": "https://github.com/bzucker4",
+	"fundingUrl": "https://github.com/sponsors/bzucker4",
+	"isDesktopOnly": false
+}
